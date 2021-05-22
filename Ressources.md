@@ -9,5 +9,5 @@ ou /dev/urandom , le générateur de nombres pseudo-aléatoires de l'OS (pour le
 (voir https://en.wikipedia.org/wiki//dev/random)
 
 ## Générateurs de vrai aléatoire quantique de Gisin à Genève
-Comparaison entre classique et quantique: https://marketing.idquantique.com/acton/attachment/11868/f-64900ef6-6e7e-4b4c-a9f9-c912a2cfde59/1/-/-/-/-/Classical%20RNG%20Vs%20QRNG_White%20Paper.pdf
+Comparaison entre "True Random Numbers Generators" classique et quantique: https://marketing.idquantique.com/acton/attachment/11868/f-64900ef6-6e7e-4b4c-a9f9-c912a2cfde59/1/-/-/-/-/Classical%20RNG%20Vs%20QRNG_White%20Paper.pdf
 Exemple d'utilisation: Loterie Romande: https://marketing.idquantique.com/acton/attachment/11868/f-0224/1/-/-/-/-/Swiss%20Lottery_QRNG%20Use%20Case.pdf
