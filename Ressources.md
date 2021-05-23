@@ -2,19 +2,19 @@
 
 ## Généralités sur les nombres aléatoires
 
-Wikipedia https://en.wikipedia.org/wiki/Random_number_generation
+* Wikipedia https://en.wikipedia.org/wiki/Random_number_generation
 
-Les nombres pseudo-aléatoires http://math.univ-lyon1.fr/~jberard/genunif-www.pdf
+* Les nombres pseudo-aléatoires http://math.univ-lyon1.fr/~jberard/genunif-www.pdf
 
-Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudorandom_number_generator
+* Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudorandom_number_generator
 
-Algorithmes
+* Algorithmes
 
-https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
+> https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
 
-https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
+> https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
 
-http://people.scs.carleton.ca/~maheshwa/courses/4109/Seminar11/Pseudorandom_number_generation_QiuliangTang_revision.pdf
+> http://people.scs.carleton.ca/~maheshwa/courses/4109/Seminar11/Pseudorandom_number_generation_QiuliangTang_revision.pdf
 
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
