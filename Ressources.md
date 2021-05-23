@@ -11,6 +11,7 @@ Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudoran
 Algorithmes
 
 https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
+
 https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
 
 ## Comment le module random de Python est-il implémenté?
