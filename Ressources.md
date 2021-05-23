@@ -4,6 +4,8 @@
 
 Wikipedia https://en.wikipedia.org/wiki/Random_number_generation
 
+Les nombres pseudo-aléatoires http://math.univ-lyon1.fr/~jberard/genunif-www.pdf
+
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
 
