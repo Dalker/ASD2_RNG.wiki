@@ -1,5 +1,9 @@
 ## Sources sur des algorithmes pseudo-aléatoires
 
+## Généralités sur les nombres aléatoires
+
+Wikipedia https://en.wikipedia.org/wiki/Random_number_generation
+
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
 
