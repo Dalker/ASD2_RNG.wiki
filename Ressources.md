@@ -14,6 +14,8 @@ https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
 
 https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
 
+http://people.scs.carleton.ca/~maheshwa/courses/4109/Seminar11/Pseudorandom_number_generation_QiuliangTang_revision.pdf
+
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
 
