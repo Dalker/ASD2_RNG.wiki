@@ -8,6 +8,8 @@ Les nombres pseudo-aléatoires http://math.univ-lyon1.fr/~jberard/genunif-www.pd
 
 Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudorandom_number_generator
 
+Algorithmes: https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
+
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
 
