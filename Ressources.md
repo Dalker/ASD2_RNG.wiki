@@ -4,6 +4,10 @@
 
 * Wikipedia https://en.wikipedia.org/wiki/Random_number_generation
 
+* encore mieux:
+  https://en.wikipedia.org/wiki/Pseudorandom_number_generator
+  a une excellente bibliographie à la fin avec **accès à des articles scientifiques que nous devrions lire**!
+
 * Les nombres pseudo-aléatoires http://math.univ-lyon1.fr/~jberard/genunif-www.pdf
 
 * Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudorandom_number_generator
