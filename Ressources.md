@@ -8,7 +8,7 @@
 
 * Générer des nombres pseudo-aléatoires https://en.wikipedia.org/wiki/Pseudorandom_number_generator
 
-  Cet article Wikipedia a une excellente bibliographie à la fin avec des liens vers *des articles scientifiques que nous devrions lire** - voir les liens avec le logo "pdf" - tous téléchargeables librement!
+  Cet article Wikipedia a une excellente bibliographie à la fin avec des liens vers **des articles scientifiques que nous devrions lire** - voir les liens avec le logo "pdf" - tous téléchargeables librement!
 
 * Algorithmes
 
