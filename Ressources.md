@@ -10,7 +10,7 @@
 
   Cet article Wikipedia a une excellente bibliographie à la fin avec des liens vers **des articles scientifiques que nous devrions lire** - voir les liens avec le logo "pdf" - tous téléchargeables librement!
 
-* Algorithmes
+## Algorithmes
 
 > https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
 
