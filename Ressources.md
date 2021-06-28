@@ -21,10 +21,17 @@
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
 
-il utilise le Mersenne Twister: https://en.wikipedia.org/wiki/Mersenne_Twister
+doc officielle: https://docs.python.org/3/library/random.html
 
-ou /dev/urandom , le générateur de nombres pseudo-aléatoires de l'OS (pour les OS sérieux genre Linux, autre chose dans windows)
-(voir https://en.wikipedia.org/wiki//dev/random)
+il utilise le Mersenne Twister: https://en.wikipedia.org/wiki/Mersenne_Twister
+d'après la doc, ceci est efficace pour des simulations (Monte-Carlo, etc.) mais pas "cryptographiquement sûr"
+
+pour de l'aléatoire plus sûr, c'est avec le générateur de nombres pseudo-aléatoires de l'OS, soit /dev/urandom Linux, CryptGenRandom dans Windows - dans les deux cas en utilisant du TRNG (True RNG) en concaténant différentes sources d'"entropie" du Hardware
+
+## historique
+Von Neumann a créé le premier "PRNG" pour un ordinateur:
+https://en.wikipedia.org/wiki/Middle-square_method
+pas du tout efficace, il permet de comprendre le principe de base
 
 ## Générateurs de vrai aléatoire quantique de Gisin à Genève
 Comparaison entre "True Random Numbers Generators" classique et quantique: https://marketing.idquantique.com/acton/attachment/11868/f-64900ef6-6e7e-4b4c-a9f9-c912a2cfde59/1/-/-/-/-/Classical%20RNG%20Vs%20QRNG_White%20Paper.pdf
