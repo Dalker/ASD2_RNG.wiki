@@ -12,6 +12,8 @@
 
 ## Algorithmes
 
+En gros on a les LCG (Linear Congruent Generator) puis les LFSR (Linear Feedback Shift Register) comme grandes familles, avec le Mersenne Twister et plus récemment le Xorshift comme les variantes les plus populaires.
+
 > https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
 
 > https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
