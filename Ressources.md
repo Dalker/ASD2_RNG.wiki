@@ -28,6 +28,11 @@ d'après la doc, ceci est efficace pour des simulations (Monte-Carlo, etc.) mais
 
 pour de l'aléatoire plus sûr, c'est avec le générateur de nombres pseudo-aléatoires de l'OS, soit /dev/urandom Linux, CryptGenRandom dans Windows - dans les deux cas en utilisant du TRNG (True RNG) en concaténant différentes sources d'"entropie" du Hardware
 
+## TRNG
+https://en.wikipedia.org/wiki/Hardware_random_number_generator
+
+C'est la base de /dev/random dans Linux et CryptGenRandom dans Windows, des générateurs de "vrai" aléatoire, utiles soit pour créer des seed de séquences PRNG, soit pour de l'aléatoire niveau crypto
+
 ## historique
 Von Neumann a créé le premier "PRNG" pour un ordinateur:
 https://en.wikipedia.org/wiki/Middle-square_method
