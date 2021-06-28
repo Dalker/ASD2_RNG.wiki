@@ -14,6 +14,8 @@
 
 En gros on a les LCG (Linear Congruent Generator) puis les LFSR (Linear Feedback Shift Register) comme grandes familles, avec le Mersenne Twister et plus récemment le Xorshift comme les variantes les plus populaires.
 
+Comparaison des trois: https://www.csuohio.edu/sites/default/files/Programmatic%20Entropy%20Exploring%20the%20Most%20Prominent%20PRNGs_0.pdf
+
 > https://www.math.arizona.edu/~tgk/mc/book_chap3.pdf
 
 > https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
