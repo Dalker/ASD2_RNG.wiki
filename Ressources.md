@@ -10,7 +10,7 @@
 
   Cet article Wikipedia a une excellente bibliographie à la fin avec des liens vers **des articles scientifiques que nous devrions lire** - voir les liens avec le logo "pdf" - tous téléchargeables librement!
 
-## Algorithmes
+## Algorithmes PRNG
 
 En gros on a les LCG (Linear Congruent Generator) puis les LFSR (Linear Feedback Shift Register) comme grandes familles, avec le Mersenne Twister et plus récemment le Xorshift comme les variantes les plus populaires.
 
@@ -21,6 +21,10 @@ Comparaison des trois: https://www.csuohio.edu/sites/default/files/Programmatic%
 > https://www.geeksforgeeks.org/pseudo-random-number-generator-prng/
 
 > http://people.scs.carleton.ca/~maheshwa/courses/4109/Seminar11/Pseudorandom_number_generation_QiuliangTang_revision.pdf
+
+> https://www.sciencedirect.com/topics/computer-science/mersenne-twister <-- mersenne twister
+
+> https://aip.scitation.org/doi/10.1063/1.5078620  <-- PRNG vs vraies suites chaotiques
 
 ## Comment le module random de Python est-il implémenté?
 https://stackoverflow.com/questions/41998399/how-exactly-does-random-random-work-in-python
